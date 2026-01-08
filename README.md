@@ -1,8 +1,8 @@
-# vLLM Infra Capstone (Mac + kind + port-forward)
+# vLLM Infra Capstone
 
 This repo is a learning project focused on **vLLM serving + the infra around it**.
 Local development is done on **macOS (Apple Silicon)** using **kind** and **port-forward**.
-GPU/vLLM validation will be done later on an external Linux GPU box.
+GPU/vLLM validation will be done later on an external Linux GPU box [Vast.ai](https://vast.ai/).
 
 ---
 
